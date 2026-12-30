@@ -1,3 +1,5 @@
+> **Fork note:** This is a fork of [openai/jukebox](https://github.com/openai/jukebox) (the generative music model, archived upstream), kept by Victor (victor-7-ops) for reference — likely of interest given his work as a musician/producer.
+
 **Status:** Archive (code is provided as-is, no updates expected)
 
 # Jukebox
